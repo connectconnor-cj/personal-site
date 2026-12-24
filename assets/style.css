@@ -44,3 +44,12 @@ ul.plain{padding-left:1.1rem}
 footer.site{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted);font-size:.92rem}
 footer.site .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 footer.site a{color:var(--muted)}
+.creds{display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;list-style:none;padding:1.25rem 0 0;margin:2rem 0 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.creds li strong{color:var(--ink)}
+.pillars{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.pillars .card h3{font-size:1.35rem}
+.todo{background:#fff4d6;border:1px dashed #c9a227;border-radius:.3rem;padding:0 .35rem;color:#6b5200;font-size:.9em}
+.tag{display:inline-block;font-size:.78rem;padding:.1rem .5rem;border-radius:1rem;background:var(--accent-soft);color:var(--accent);margin-top:.6rem}
+nav a.cta{color:#fff;background:var(--accent);padding:.35rem .8rem;border-radius:.4rem}
+nav a.cta:hover,nav a.cta[aria-current=page]{color:#fff}
+.pub{font-size:.97rem}

@@ -3,10 +3,12 @@
 Static site (plain HTML + CSS, no build step) for Connor Joyce and Desired Outcome Labs.
 
 ## Pages
-- `index.html` — about, experience, book, recent writing, contact
-- `labs.html` — Desired Outcome Labs consulting
-- `speaking.html` — talks and workshops
-- `writing.html` — articles and free resources
+- `index.html` — home: who Connor is, credentials, four pillars, book, ventures, research
+- `writing.html` — book, AI and behavioral science articles, published research, resources
+- `speaking.html` — talks, keynote topics, workshops
+- `ventures.html` — businesses; `labs.html` is the Desired Outcome Labs page
+- `about.html` — story, experience, research
+- `work.html` — work with me: roles, speaking, consulting
 - `404.html`
 
 Styles live in `assets/style.css`. The header and footer are repeated in each page, so change them in every file.

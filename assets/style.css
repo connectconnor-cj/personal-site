@@ -53,3 +53,5 @@ footer.site a{color:var(--muted)}
 nav a.cta{color:#fff;background:var(--accent);padding:.35rem .8rem;border-radius:.4rem}
 nav a.cta:hover,nav a.cta[aria-current=page]{color:#fff}
 .pub{font-size:.97rem}
+.timeline ul.plain{margin:.4rem 0 0;color:var(--muted);font-size:.95rem}
+.timeline ul.plain li{margin:.15rem 0;padding:0;border:0}
